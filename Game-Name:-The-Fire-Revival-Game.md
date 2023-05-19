@@ -1,4 +1,4 @@
-# Game Name: The Revival Shooter
+# Game Name: The Fire Revival Game
 
 # Team members: 
 
